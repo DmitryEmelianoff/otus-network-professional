@@ -1,6 +1,6 @@
-#### Курс "[Network Enginer. Professional](https://otus.ru/lessons/setevoy-inzhener/)" от [OTUS.RU](https://otus.ru/)
+#### Курс "[Network Engineer. Professional](https://otus.ru/lessons/setevoy-inzhener/)" от [OTUS.RU](https://otus.ru/)
 
-Данный репозиторий создан в рамках обучения на курсе "Network Enginer. Professional" в образовательном центре OTUS.
+Данный репозиторий создан в рамках обучения на курсе "Network Engineer. Professional" в образовательном центре OTUS.
 
 Основная цель — закрепление теоретических знаний на практике путем выполнения серии домашних заданий, предусмотренных учебной программой. Репозиторий служит портфолио выполненных работ и демонстрирует прогресс в изучении сетевых технологий.
 
